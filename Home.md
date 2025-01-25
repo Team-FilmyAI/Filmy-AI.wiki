@@ -7,7 +7,7 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 
 ## Our Team
 
-| ![Image](https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Ruchi.jpg) | ![Image](https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Gargi.png) | ![Image](https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Gayatri.jpg) | ![Image](https://via.placeholder.com/150) |
+| ![Image](https://via.placeholder.com/150) | ![Image](https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Ruchi.jpg) | ![Image](https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Gargi.png) | ![Image](https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Gayatri.jpg) |
 |:-----------------------------------------:|:-----------------------------------------:|:-----------------------------------------:|:-----------------------------------------:|
 | **John Doe**  <br> Developer <br> [john.doe@example.com](mailto:john.doe@example.com) | **Jane Smith**  <br> Designer <br> [jane.smith@example.com](mailto:jane.smith@example.com) | **Sam Wilson**  <br> Tester <br> [sam.wilson@example.com](mailto:sam.wilson@example.com) | **Ellie Brown**  <br> Manager <br> [ellie.brown@example.com](mailto:ellie.brown@example.com) |
 | ![Image](https://via.placeholder.com/150) | ![Image](https://via.placeholder.com/150) | ![Image](https://via.placeholder.com/150) | ![Image](https://via.placeholder.com/150) |
