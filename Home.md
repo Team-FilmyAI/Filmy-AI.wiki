@@ -15,7 +15,7 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 
 | ![Image](https://via.placeholder.com/150) | ![Image](https://via.placeholder.com/150) | ![Image](https://via.placeholder.com/150) | ![Image](https://via.placeholder.com/150) |
 |:-----------------------------------------:|:-----------------------------------------:|:-----------------------------------------:|:-----------------------------------------:|
-| **Liam Gray**  <br> Data Analyst <br> [liam.gray@example.com](mailto:liam.gray@example.com) | **Sophie Blue**  <br> Project Lead <br> [sophie.blue@example.com](mailto:sophie.blue@example.com) | **Ethan Violet**  <br> QA Engineer <br> [ethan.violet@example.com](mailto:ethan.violet@example.com) | **Olivia Pink**  <br> Architect <br> [olivia.pink@example.com](mailto:olivia.pink@example.com) |
+| **Grishma Pandiyath**  <br> Backend Developer Intern <br> [grishma.pandiyath@gmail.com](mailto:grishma.pandiyath@gmail.com) | **Rithika Kondapalli**  <br> Project Manager <br> [rithikakondapalli3@gmail.com](mailto:rithikakondapalli3@gmail.com) | **Vivek kalaskar**  <br> Data Science Intern <br> [vivekkalaskar005@gmail.com](mailto:vivekkalaskar005@gmail.com) | **Yash Kantharia**  <br> Data Scientist <br> [yashkantharia17@gmail.com](mailto:yashkantharia17@gmail.com) |
 
 | ![Image](https://via.placeholder.com/150) | ![Image](https://via.placeholder.com/150) | ![Image](https://via.placeholder.com/150) | ![Image](https://via.placeholder.com/150) |
 |:-----------------------------------------:|:-----------------------------------------:|:-----------------------------------------:|:-----------------------------------------:|
