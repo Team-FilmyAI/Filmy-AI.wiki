@@ -33,7 +33,7 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 
 ## Programming Language
 
-| ![Java](<img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Java.png" width="500" height="300"/> ) | ![HTML](img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/html.png" width="500" height="300"/>) | ![CSS](img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/css.jpg" width="500" height="300"/>) | ![Javascript](<img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Javascript.png" width="500" height="300"/>) |
+|<img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Java.png" width="500" height="300"/> | img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/html.png" width="500" height="300"/>| <img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/css.jpg" width="500" height="300"/>|<img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Javascript.png" width="500" height="300"/>|
 |----------------|----------------|-------------|-------------|
 | **Java** | **HTML** | **CSS** | **Javascript** |
 
