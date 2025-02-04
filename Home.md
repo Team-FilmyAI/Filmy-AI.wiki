@@ -11,10 +11,7 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 |--------------------------------|------------------------------|------------------------------|-----------------------------|
 | **Payal Dedhia** | **Ruchi Sharma** | **Gargi Kulkarni** | **Gayatri Kulkarni** |
 | *Founder (CEO)* | *Backend Consultant Developer* | *Associate Frontend Developer* | *Associate Frontend Developer* |
-| [payal.filmy.ai@gmail.com](mailto:payal.filmy.ai@gmail.com) | [ruchisharmar06011994@gmail.com](mailto:ruchisharmar06011994@gmail.com) |[gargikulkarni1899@gmail.com](mailto:gargikulkarni1899@gmail.com) | [gayatrikulkarni1899@gmail.com](mailto:gayatrikulkarni1899@gmail.com) |
-
----
-
+| [payal.filmy.ai@gmail.com](mailto:payal.filmy.ai@gmail.com) | [ruchisharmar06011994@gmail.com](mailto:ruchisharmar06011994@gmail.com) |[gargikulkarni1899@gmail.com](mailto:gargikulkarni1899@gmail.com) | [gayatrikulkarni1899@gmail.com](mailto:gayatrikulkarni1899@gmail.com) 
 | ![Somil](https://via.placeholder.com/150) | ![Kiran](https://via.placeholder.com/150) | ![Kuldeep](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kuldeep.jpg) | ![Tarun](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Tarun.jpg) |
 |--------------------------------|------------------------------|------------------------------|-----------------------------|
 | **Somil Saparia** | **Kiran Vasala** | **Kuldeep Saindane** | **Tarun Ramapuram** |
