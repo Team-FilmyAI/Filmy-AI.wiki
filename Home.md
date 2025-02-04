@@ -16,6 +16,10 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 | **Somil Saparia** | **Kiran Vasala** | **Kuldeep Saindane** | **Tarun Ramapuram** |
 | *Associate Full Stack Developer* | *Frontend Developer Intern* | *Backend Developer Intern* | *Backend Developer Intern* |
 | [sapariasomil@gmail.com](mailto:sapariasomil@gmail.com) | [vasalak@gmail.com](mailto:vasalak@gmail.com) | [kuldeepsaindane6@gmail.com](mailto:kuldeepsaindane6@gmail.com) | [tarunramapuram@gmail.com](mailto:tarunramapuram@gmail.com) |
+| ![Grishma](https://via.placeholder.com/150) | ![Rithika](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Rithika.jpg) | ![Vivek](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Vivek.jpg) | ![Yash](https://via.placeholder.com/150) |
+| **Grishma Pandiyath** | **Rithika Kondapalli** | **Vivek kalaskar** | **Yash Kantharia** |
+| *Backend Developer Intern* | *Project Manager* | *Data Science Intern* | *Data Scientist* |
+| [grishma.pandiyath@gmail.com](mailto:grishma.pandiyath@gmail.com) | [rithikakondapalli3@gmail.com](mailto:rithikakondapalli3@gmail.com) | [vivekkalaskar005@gmail.com](mailto:vivekkalaskar005@gmail.com) | [yashkantharia17@gmail.com](mailto:yashkantharia17@gmail.com) |
 
 
 
