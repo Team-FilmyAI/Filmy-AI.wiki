@@ -33,11 +33,10 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 
 ## Programming Language
 
-| ![Python](https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg) | ![JavaScript](https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png) | ![HTML](https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg) | ![CSS](https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg) |
+| ![Java](https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg) | ![HTML](https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png) | ![CSS](https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg) | ![Javascript](https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg) |
 |----------------|----------------|-------------|-------------|
-| **Python** | **JavaScript** | **HTML** | **CSS** |
+| **Java** | **HTML** | **CSS** | **Javascript** |
 
-This page lists the programming languages and technologies used in our project.
 
 
 
