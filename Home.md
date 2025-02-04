@@ -50,7 +50,11 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 |----------------|
 | **PostgreSQL** |
 
+## Tools
 
+|<img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Java.png" width="50" height="50"/> | <img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/html.png" width="50" height="50"/>| <img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/css.jpg" width="50" height="50"/>|<img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Javascript.png" width="50" height="50"/>|
+|----------------|----------------|-------------|-------------|
+| **Java** | **HTML** | **CSS** | **Javascript** |
 
 
 
