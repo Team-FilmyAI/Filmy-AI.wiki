@@ -38,6 +38,13 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 | **Java** | **HTML** | **CSS** | **Javascript** |
 
 
+## Frameworks
+
+|<img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Java.png" width="50" height="50"/> | 
+|----------------|
+| **SpringBoot** |
+
+
 
 
 
