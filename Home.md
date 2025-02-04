@@ -46,7 +46,7 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 
 ## Database
 
-|<img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/springboot.png" width="50" height="50"/> | 
+|<img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Postgresql.png" width="50" height="50"/> | 
 |----------------|
 | **PostgreSQL** |
 
