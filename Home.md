@@ -16,7 +16,7 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 
 ---
 
-| ![Somil](https://via.placeholder.com/150) | ![Kiran](https://via.placeholder.com/150) | ![Kuldeep](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kuldeep.png) | ![Tarun](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Tarun.jpg) |
+| ![Somil](https://via.placeholder.com/150) | ![Kiran](https://via.placeholder.com/150) | ![Kuldeep](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kuldeep.jpg) | ![Tarun](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Tarun.jpg) |
 |--------------------------------|------------------------------|------------------------------|-----------------------------|
 | **Somil Saparia** | **Kiran Vasala** | **Kuldeep Saindane** | **Tarun Ramapuram** |
 | *Associate Full Stack Developer* | *Frontend Developer Intern* | *Backend Developer Intern* | *Backend Developer Intern* |
