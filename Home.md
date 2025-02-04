@@ -27,7 +27,7 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 
 ## Project Design
 
-<img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Project%20Design.png" width="400" height="200"/>
+<img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Project%20Design.png" width="500" height="300"/>
 
 
 
