@@ -29,5 +29,16 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 
 <img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Project%20Design.png" width="500" height="300"/>
 
+# Language and Tools
+
+## Programming Language
+
+| ![Python](https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg) | ![JavaScript](https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png) | ![HTML](https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg) | ![CSS](https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg) |
+|----------------|----------------|-------------|-------------|
+| **Python** | **JavaScript** | **HTML** | **CSS** |
+
+This page lists the programming languages and technologies used in our project.
+
+
 
 
