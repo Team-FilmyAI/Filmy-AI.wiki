@@ -12,7 +12,7 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 | **Payal Dedhia** | **Ruchi Sharma** | **Gargi Kulkarni** | **Gayatri Kulkarni** |
 | *Founder (CEO)* | *Backend Consultant Developer* | *Associate Frontend Developer* | *Associate Frontend Developer* |
 | [payal.filmy.ai@gmail.com](mailto:payal.filmy.ai@gmail.com) | [ruchisharmar06011994@gmail.com](mailto:ruchisharmar06011994@gmail.com) |[gargikulkarni1899@gmail.com](mailto:gargikulkarni1899@gmail.com) | [gayatrikulkarni1899@gmail.com](mailto:gayatrikulkarni1899@gmail.com) 
-| ![Somil](https://via.placeholder.com/150) | ![Kiran](https://via.placeholder.com/150) | ![Kuldeep](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kuldeep.jpg) | ![Tarun](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Tarun.jpg) |
+| ![Somil](https://via.placeholder.com/150) | ![Kiran](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kiran.jpg) | ![Kuldeep](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kuldeep.jpg) | ![Tarun](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Tarun.jpg) |
 | **Somil Saparia** | **Kiran Vasala** | **Kuldeep Saindane** | **Tarun Ramapuram** |
 | *Associate Full Stack Developer* | *Frontend Developer Intern* | *Backend Developer Intern* | *Backend Developer Intern* |
 | [sapariasomil@gmail.com](mailto:sapariasomil@gmail.com) | [vasalak@gmail.com](mailto:vasalak@gmail.com) | [kuldeepsaindane6@gmail.com](mailto:kuldeepsaindane6@gmail.com) | [tarunramapuram@gmail.com](mailto:tarunramapuram@gmail.com) |
@@ -20,7 +20,7 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 | **Grishma Pandiyath** | **Rithika Kondapalli** | **Vivek kalaskar** | **Yash Kantharia** |
 | *Backend Developer Intern* | *Project Manager* | *Data Science Intern* | *Data Scientist* |
 | [grishma.pandiyath@gmail.com](mailto:grishma.pandiyath@gmail.com) | [rithikakondapalli3@gmail.com](mailto:rithikakondapalli3@gmail.com) | [vivekkalaskar005@gmail.com](mailto:vivekkalaskar005@gmail.com) | [yashkantharia17@gmail.com](mailto:yashkantharia17@gmail.com) |
-| ![Devyani](https://via.placeholder.com/150) | ![Kosha](https://via.placeholder.com/150) | ![Purvansh](https://via.placeholder.com/150) | 
+| ![Devyani](https://via.placeholder.com/150) | ![Kosha](https://via.placeholder.com/150) | ![Purvansh](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Purvansh.jpg) | 
 | **Devyani Nandanwar** | **Kosha Gohil** | **Purvansh Bhatt** | 
 | *Associate Cybersecurity & QA Engineer* | *Associate Cybersecurity & QA Engineer* | *Associate Cybersecurity & QA Engineer* |
 | [dnandanwar5@gmail.com](mailto:dnandanwar5@gmail.com) | [gohilkosha@gmail.com](mailto:gohilkosha@gmail.com) | [purvansh95b@gmail.com](mailto:purvansh95b@gmail.com) | 
