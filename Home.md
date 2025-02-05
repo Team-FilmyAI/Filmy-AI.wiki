@@ -52,7 +52,7 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 
 ## Tools
 
-|<img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/github.png" width="50" height="50"/> | <img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/vscode.jpg" width="50" height="50"/>| <img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/trello.png" width="50" height="50"/>|<img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Javascript.png" width="50" height="50"/>|<img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Javascript.png" width="50" height="50"/>|
+|<img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/github.png" width="50" height="50"/> | <img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/vscode.jpg" width="50" height="50"/>| <img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/trello.png" width="50" height="50"/>|<img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/zoom.png" width="50" height="50"/>|<img src="https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Javascript.png" width="50" height="50"/>|
 |----------------|----------------|-------------|-------------|-------------|
 | **GitHub** | **VS code** | **Trello** | **Zoom** | **Slack** |
 
