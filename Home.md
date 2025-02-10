@@ -56,5 +56,7 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 |----------------|----------------|-------------|-------------|-------------|
 | **GitHub** | **VS code** | **Trello** | **Zoom** | **Slack** |
 
+## Team Work Agreement
+
 
 
