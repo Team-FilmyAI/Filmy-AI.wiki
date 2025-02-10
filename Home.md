@@ -58,5 +58,5 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 
 ## Team Work Agreement
 
-
+https://github.com/Team-FilmyAI/Filmy-AI/blob/main/wiki_images/Team%20Agreement.docx
 
