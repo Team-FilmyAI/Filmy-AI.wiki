@@ -17,7 +17,7 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 | *Associate Full Stack Developer* | *Frontend Developer Intern* | *Backend Developer Intern* | *Backend Developer Intern* |
 | [sapariasomil@gmail.com](mailto:sapariasomil@gmail.com) | [vasalak@gmail.com](mailto:vasalak@gmail.com) | [kuldeepsaindane6@gmail.com](mailto:kuldeepsaindane6@gmail.com) | [tarunramapuram@gmail.com](mailto:tarunramapuram@gmail.com) |
 | ![Grishma](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Grishma.jpg) | ![Rithika](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Rithika.jpg) | ![Vivek](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Vivek.jpg) | ![Yash](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/yash.png) |
-| **Grishma Pandiyath** | **Rithika Kondapalli** | **Vivek kalaskar** | **Yash Kantharia** |
+| **Grishma Pandiyath** | **Rithika Kondapalli** | **Vivek Kalaskar** | **Yash Kantharia** |
 | *Backend Developer Intern* | *Project Manager* | *Data Science Intern* | *Data Scientist* |
 | [grishma.pandiyath@gmail.com](mailto:grishma.pandiyath@gmail.com) | [rithikakondapalli3@gmail.com](mailto:rithikakondapalli3@gmail.com) | [vivekkalaskar005@gmail.com](mailto:vivekkalaskar005@gmail.com) | [yashkantharia17@gmail.com](mailto:yashkantharia17@gmail.com) |
 | ![Devyani](https://via.placeholder.com/150) | ![Kosha](https://via.placeholder.com/150) | ![Purvansh](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Purvansh.jpg) | 
