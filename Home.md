@@ -7,7 +7,7 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 
 ## Our Team
 
-| ![Payal](https://via.placeholder.com/150) | ![Ruchi](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Ruchi.jpg) | ![Gargi](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Gargi.png) | ![Gayatri](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Gayatri.jpg) |
+| ![Payal](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Payal.png) | ![Ruchi](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Ruchi.jpg) | ![Gargi](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Gargi.png) | ![Gayatri](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Gayatri.jpg) |
 |--------------------------------|------------------------------|------------------------------|-----------------------------|
 | *Payal Dedhia* | *Ruchi Sharma* | *Gargi Kulkarni* | *Gayatri Kulkarni* |
 | Founder (CEO) | Backend Consultant Developer | Associate Frontend Developer | Associate Frontend Developer |
