@@ -7,13 +7,13 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 
 ## Our Team
 
-<div style="overflow-x:auto;">
-  <table style="table-layout: fixed; width: 100%;">
+<div style="overflow-x:auto; max-width: 100%; width: 100%; margin: 0 auto;">
+  <table style="table-layout: fixed; width: 100%; border-collapse: collapse;">
     <tr>
-      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Payal.png" width="150"></td>
-      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Ruchi.jpg" width="150"></td>
-      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Gargi.png" width="150"></td>
-      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Gayatri.jpg" width="150"></td>
+      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Payal.png" style="max-width: 100%; width: 150px;"></td>
+      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Ruchi.jpg" style="max-width: 100%; width: 150px;"></td>
+      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Gargi.png" style="max-width: 100%; width: 150px;"></td>
+      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Gayatri.jpg" style="max-width: 100%; width: 150px;"></td>
     </tr>
     <tr>
       <td><i>Payal Dedhia</i></td>
@@ -34,10 +34,10 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
       <td><a href="mailto:gayatrikulkarni1899@gmail.com">gayatrikulkarni1899@gmail.com</a></td>
     </tr>
     <tr>
-      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Somil.jpg" width="150"></td>
-      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kiran.jpg" width="150"></td>
-      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kuldeep.jpg" width="150"></td>
-      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Tarun.jpg" width="150"></td>
+      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Somil.jpg" style="max-width: 100%; width: 150px;"></td>
+      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kiran.jpg" style="max-width: 100%; width: 150px;"></td>
+      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kuldeep.jpg" style="max-width: 100%; width: 150px;"></td>
+      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Tarun.jpg" style="max-width: 100%; width: 150px;"></td>
     </tr>
     <tr>
       <td><i>Somil Saparia</i></td>
@@ -58,10 +58,10 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
       <td><a href="mailto:tarunramapuram@gmail.com">tarunramapuram@gmail.com</a></td>
     </tr>
     <tr>
-      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Grishma.jpg" width="150"></td>
-      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Rithika.jpg" width="150"></td>
-      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Vivek.jpg" width="150"></td>
-      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/yash.png" width="150"></td>
+      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Grishma.jpg" style="max-width: 100%; width: 150px;"></td>
+      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Rithika.jpg" style="max-width: 100%; width: 150px;"></td>
+      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Vivek.jpg" style="max-width: 100%; width: 150px;"></td>
+      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/yash.png" style="max-width: 100%; width: 150px;"></td>
     </tr>
     <tr>
       <td><i>Grishma Pandiyath</i></td>
@@ -82,9 +82,9 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
       <td><a href="mailto:yashkantharia17@gmail.com">yashkantharia17@gmail.com</a></td>
     </tr>
     <tr>
-      <td><img src="https://via.placeholder.com/150" width="150"></td>
-      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kosha.png" width="150"></td>
-      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Purvansh.jpg" width="150"></td>
+      <td><img src="https://via.placeholder.com/150" style="max-width: 100%; width: 150px;"></td>
+      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kosha.png" style="max-width: 100%; width: 150px;"></td>
+      <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Purvansh.jpg" style="max-width: 100%; width: 150px;"></td>
       <td></td>
     </tr>
     <tr>
