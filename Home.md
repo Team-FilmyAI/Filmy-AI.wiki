@@ -7,8 +7,8 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 
 ## Our Team
 
-<div style="overflow-x:auto; max-width: 100%; width: 100%; margin: 0 auto;">
-  <table style="table-layout: fixed; width: 100%; border-collapse: collapse;">
+<div style="max-width: 100%; width: 100%; margin: 0 auto;">
+  <table style="width: 100%; border-collapse: collapse;">
     <tr>
       <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Payal.png" style="max-width: 100%; width: 150px;"></td>
       <td><img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Ruchi.jpg" style="max-width: 100%; width: 150px;"></td>
