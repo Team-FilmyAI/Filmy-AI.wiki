@@ -7,24 +7,23 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 
 ## Our Team
 
-| ![Payal](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Payal.png) | ![Ruchi](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Ruchi.jpg) | ![Gargi](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Gargi.png) | ![Gayatri](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Gayatri.jpg) |
+| <img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Payal.png" width="150"> | <img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Ruchi.jpg" width="150"> | <img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Gargi.png" width="150"> | <img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Gayatri.jpg" width="150"> |
 |--------------------------------|------------------------------|------------------------------|-----------------------------|
 | *Payal Dedhia* | *Ruchi Sharma* | *Gargi Kulkarni* | *Gayatri Kulkarni* |
 | Founder (CEO) | Backend Consultant Developer | Associate Frontend Developer | Associate Frontend Developer |
 | [payal.filmy.ai@gmail.com](mailto:payal.filmy.ai@gmail.com) | [ruchisharmar06011994@gmail.com](mailto:ruchisharmar06011994@gmail.com) |[gargikulkarni1899@gmail.com](mailto:gargikulkarni1899@gmail.com) | [gayatrikulkarni1899@gmail.com](mailto:gayatrikulkarni1899@gmail.com) |
-| ![Somil](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Somil.jpg) | ![Kiran](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kiran.jpg) | ![Kuldeep](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kuldeep.jpg) | ![Tarun](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Tarun.jpg) |
+| <img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Somil.jpg" width="150"> | <img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kiran.jpg" width="150"> | <img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kuldeep.jpg" width="150"> | <img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Tarun.jpg" width="150"> |
 | *Somil Saparia* | *Kiran Vasala* | *Kuldeep Saindane* | *Tarun Ramapuram* |
 | Associate Full Stack Developer | Frontend Developer Intern | Backend Developer Intern | Backend Developer Intern |
 | [sapariasomil@gmail.com](mailto:sapariasomil@gmail.com) | [vasalak@gmail.com](mailto:vasalak@gmail.com) | [kuldeepsaindane6@gmail.com](mailto:kuldeepsaindane6@gmail.com) | [tarunramapuram@gmail.com](mailto:tarunramapuram@gmail.com) |
-| ![Grishma](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Grishma.jpg) | ![Rithika](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Rithika.jpg) | ![Vivek](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Vivek.jpg) | ![Yash](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/yash.png) |
+| <img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Grishma.jpg" width="150"> | <img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Rithika.jpg" width="150"> | <img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Vivek.jpg" width="150"> | <img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/yash.png" width="150"> |
 | *Grishma Pandiyath* | *Rithika Kondapalli* | *Vivek Kalaskar* | *Yash Kantharia* |
 | Backend Developer Intern | Project Manager | Data Science Intern | Data Scientist |
 | [grishma.pandiyath@gmail.com](mailto:grishma.pandiyath@gmail.com) | [rithikakondapalli3@gmail.com](mailto:rithikakondapalli3@gmail.com) | [vivekkalaskar005@gmail.com](mailto:vivekkalaskar005@gmail.com) | [yashkantharia17@gmail.com](mailto:yashkantharia17@gmail.com) |
-| ![Devyani](https://via.placeholder.com/150) | ![Kosha](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kosha.png) | ![Purvansh](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Purvansh.jpg) |  |
-| *Devyani Nandanwar* | *Kosha Gohil* | *Purvansh Bhatt* |  
-| Associate Cybersecurity & QA Engineer | Associate Cybersecurity & QA Engineer | Associate Cybersecurity & QA Engineer |  
-| [dnandanwar5@gmail.com](mailto:dnandanwar5@gmail.com) | [gohilkosha@gmail.com](mailto:gohilkosha@gmail.com) | [purvansh95b@gmail.com](mailto:purvansh95b@gmail.com) |  
-
+| <img src="https://via.placeholder.com/150" width="150"> | <img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kosha.png" width="150"> | <img src="https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Purvansh.jpg" width="150"> |  |
+| *Devyani Nandanwar* | *Kosha Gohil* | *Purvansh Bhatt* |  |
+| Associate Cybersecurity & QA Engineer | Associate Cybersecurity & QA Engineer | Associate Cybersecurity & QA Engineer |  |
+| [dnandanwar5@gmail.com](mailto:dnandanwar5@gmail.com) | [gohilkosha@gmail.com](mailto:gohilkosha@gmail.com) | [purvansh95b@gmail.com](mailto:purvansh95b@gmail.com) |  |
 
 ## System Design
 
