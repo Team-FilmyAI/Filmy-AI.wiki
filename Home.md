@@ -21,9 +21,10 @@ At FilmyAI, we leverage the power of AI to connect filmmakers. Discover your per
 | Backend Developer Intern | Project Manager | Data Science Intern | Data Scientist |
 | [grishma.pandiyath@gmail.com](mailto:grishma.pandiyath@gmail.com) | [rithikakondapalli3@gmail.com](mailto:rithikakondapalli3@gmail.com) | [vivekkalaskar005@gmail.com](mailto:vivekkalaskar005@gmail.com) | [yashkantharia17@gmail.com](mailto:yashkantharia17@gmail.com) |
 | ![Devyani](https://via.placeholder.com/150) | ![Kosha](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Kosha.png) | ![Purvansh](https://raw.githubusercontent.com/Team-FilmyAI/Filmy-AI/main/wiki_images/Purvansh.jpg) |  |
-| *Devyani Nandanwar* | *Kosha Gohil* | *Purvansh Bhatt* |  |
-| Associate Cybersecurity & QA Engineer | Associate Cybersecurity & QA Engineer | Associate Cybersecurity & QA Engineer |  |
-| [dnandanwar5@gmail.com](mailto:dnandanwar5@gmail.com) | [gohilkosha@gmail.com](mailto:gohilkosha@gmail.com) | [purvansh95b@gmail.com](mailto:purvansh95b@gmail.com) |  |
+| *Devyani Nandanwar* | *Kosha Gohil* | *Purvansh Bhatt* |  
+| Associate Cybersecurity & QA Engineer | Associate Cybersecurity & QA Engineer | Associate Cybersecurity & QA Engineer |  
+| [dnandanwar5@gmail.com](mailto:dnandanwar5@gmail.com) | [gohilkosha@gmail.com](mailto:gohilkosha@gmail.com) | [purvansh95b@gmail.com](mailto:purvansh95b@gmail.com) |  
+
 
 ## System Design
 
